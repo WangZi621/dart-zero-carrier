@@ -97,6 +97,12 @@ this is a pcb only project, there's no 3D modeled parts. the source is the kicad
 
 design submission. ERC has 0 errors. DRC has 0 unconnected nets and 0 clearance errors, just 2 courtyard overlaps where the mounting holes sit right next to J3 (same spot as on Variscite's own board, so that's expected). JLC files are exported, but i haven't built one yet.
 
+## how i used ai
+
+this is my first electronics project, so i used claude as a tutor the whole way. it explained how schematics, power and usb-c work, helped me read the dart datasheet, suggested parts and checked pin numbers.
+
+i drew the whole schematic and placed and routed the pcb myself in kicad. some of the design choices were mine too, like moving the header, button and boot switch to the top as smd parts so nothing pokes thru to the dart side, and swapping the solder jumpers for a dip switch.
+
 ## credits
 
 - pinouts, boot settings and power limits from the Variscite DART-MX8M-MINI datasheet (Rev 1.16)
