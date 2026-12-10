@@ -72,6 +72,10 @@ the schematic is split into 5 sheets (full pdf is in [hardware/schematic.pdf](ha
 
 the header pins are wired up, but linux still needs a device tree change before you can use them as gpio, i2c or spi. that's the next software step.
 
+## cad / source files
+
+this is a pcb only project, there's no 3D modeled parts. the source is the kicad 10 project in [`hardware/`](hardware/) and a full STEP of the board is in [`3d/dart-carrier.step`](3d/dart-carrier.step).
+
 ## repo
 
 | folder | what's in it |
