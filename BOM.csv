@@ -1,21 +1,16 @@
-Reference,Qty,Part,LCSC,Link,Who puts it on
-C1,1,100uF 1206 cap (VBAT),C15008,https://jlcpcb.com/partdetail/C15008,JLC (bottom side)
-C2,1,100nF 0603 cap (SD),C14663,https://jlcpcb.com/partdetail/C14663,JLC (bottom side)
-C3,1,1uF 0603 cap (SD),C15849,https://jlcpcb.com/partdetail/C15849,JLC (bottom side)
-D1,1,SS34 Schottky diode,C8678,https://jlcpcb.com/partdetail/C8678,JLC (bottom side)
-D2,1,red 0603 LED,C2286,https://jlcpcb.com/partdetail/C2286,JLC (bottom side)
-F1,1,500mA resettable fuse 1206,C369160,https://jlcpcb.com/partdetail/C369160,JLC (bottom side)
-J1 J2 J3,3,Hirose DF40HC(3.0)-90DS-0.4V(51) socket for the DART,C2889860,https://jlcpcb.com/partdetail/C2889860,JLC (bottom side)
-J4,1,HRO TYPE-C-31-M-12 USB-C,C165948,https://jlcpcb.com/partdetail/C165948,JLC (bottom side)
-J5,1,HRO TYPE-C-31-M-12 USB-C,C165948,https://jlcpcb.com/partdetail/C165948,JLC (bottom side)
-J6,1,Hirose DM3AT-SF-PEJM5 microSD slot,C114218,https://jlcpcb.com/partdetail/C114218,JLC (bottom side)
-R1 R2,2,5.1k 0603,C23186,https://jlcpcb.com/partdetail/C23186,JLC (bottom side)
-R3 R4,2,56k 0603,C23206,https://jlcpcb.com/partdetail/C23206,JLC (bottom side)
-R5 R6 R7 R9,4,4.7k 0603,C23162,https://jlcpcb.com/partdetail/C23162,JLC (bottom side)
-R8,1,1k 0603,C21190,https://jlcpcb.com/partdetail/C21190,JLC (bottom side)
-SW1,1,XKB TS-1187A power button,C318884,https://jlcpcb.com/partdetail/C318884,me (top side)
-SW2,1,2 position SMD DIP switch 2.54mm low profile (boot mode),-,https://www.lcsc.com/search?q=2P%20SMD%20DIP%20switch%202.54mm,me (top side)
-J7,1,2x20 SMD pin header 2.54mm,-,https://www.lcsc.com/search?q=2x20%20SMD%20pin%20header%202.54mm,me (top side)
--,1,Variscite DART-MX8M-MINI v1.1 (1GB RAM 8GB eMMC) about $8.50 on eBay,-,https://www.ebay.com/sch/i.html?_nkw=DART-MX8M-MINI,plugs in
--,4,M2 standoff 3mm tall + M2 screws,-,https://www.amazon.com/s?k=M2+3mm+standoff,me
--,1,u.FL dual band WiFi antenna,-,https://www.amazon.com/s?k=u.fl+dual+band+wifi+antenna,plugs in
+Part,What it's for,Qty,Each ($),Link
+JLCPCB order (5x 4 layer PCB + economic assembly of 2 boards incl. parts and shipping),the board itself with all bottom side parts placed,1,75.00,https://jlcpcb.com/quote
+Variscite DART-MX8M-MINI v1.1 1GB/8GB (incl. $6.53 shipping),the computer module (2 spares),5,15.03,https://www.ebay.com/sch/i.html?_nkw=DART-MX8M-MINI
+M2 3mm standoff + screw kit,holds the dart at the right height,1,8.00,https://www.amazon.com/s?k=M2+3mm+standoff+kit
+u.FL dual band wifi antenna (2 pack),wifi/bt antenna for the dart,1,9.00,https://www.amazon.com/s?k=u.fl+dual+band+wifi+antenna
+2x20 SMD pin header 2.54mm,40 pin gpio header (hand soldered),3,1.00,https://www.lcsc.com/search?q=2x20%20SMD%20pin%20header
+2 position SMD DIP switch 2.54mm,boot mode switch (hand soldered),3,0.30,https://www.lcsc.com/search?q=2P%20SMD%20DIP%20switch
+XKB TS-1187A button (min order 20),power button (hand soldered),20,0.02,https://www.lcsc.com/product-detail/C318884.html
+spare DF40HC(3.0)-90DS-0.4V(51) socket,spare dart sockets for repairs,6,1.80,https://www.lcsc.com/product-detail/C2889860.html
+spare HRO TYPE-C-31-M-12 usb-c,spare usb-c ports,5,0.17,https://www.lcsc.com/product-detail/C165948.html
+spare Hirose DM3AT microSD slot,spare sd slots,2,1.40,https://www.lcsc.com/product-detail/C114218.html
+spare SS34 diode (min order 20),spare power diode,20,0.035,https://www.lcsc.com/product-detail/C8678.html
+spare 500mA resettable fuse (min order 20),spare usb fuse,20,0.023,https://www.lcsc.com/product-detail/C369160.html
+spare 100uF 1206 cap (min order 10),spare VBAT cap,10,0.089,https://www.lcsc.com/product-detail/C15008.html
+spare 0603 resistors/caps/leds (5.1k 56k 4.7k 1k 100nF 1uF red led),spare small parts,1,2.50,https://www.lcsc.com/
+LCSC shipping,shipping for the spare parts,1,10.00,https://www.lcsc.com/
