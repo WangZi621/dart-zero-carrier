@@ -1,0 +1,7815 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "54b63b69-160f-42a3-9ac4-652c13381b18")
+	(paper "A4")
+	(title_block
+		(title "DART-MX8M-MINI v1.1 Carrier Board - SoM")
+		(date "2026-11-27")
+		(rev "0.1")
+		(comment 1 "Target SoM: Variscite DART-MX8M-MINI v1.1")
+		(comment 2 "Stackup: JLCPCB JLC04161H-7628 (4-layer, 1.6mm)")
+	)
+	(lib_symbols
+		(symbol "dart:DF40HC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 60.96 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DF40HC"
+				(at 0 -60.96 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "dart:CONN-SMD_DF40HC-3.0-90DS-0.4V-51"
+				(at 0 -63.5 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2889860.pdf"
+				(at 0 -66.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "HRS(广濑)"
+				(at 0 -68.58 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DF40HC(3.0)-90DS-0.4V(51)"
+				(at 0 -71.12 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2889860"
+				(at 0 -73.66 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DF40HC_0_1"
+				(rectangle
+					(start -5.08 58.42)
+					(end 5.08 -58.42)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -3.81 57.15)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 55.88 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 53.34 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 50.8 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 48.26 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 45.72 0)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 43.18 0)
+					(length 2.54)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 40.64 0)
+					(length 2.54)
+					(name "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 38.1 0)
+					(length 2.54)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 35.56 0)
+					(length 2.54)
+					(name "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 33.02 0)
+					(length 2.54)
+					(name "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 30.48 0)
+					(length 2.54)
+					(name "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 27.94 0)
+					(length 2.54)
+					(name "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 25.4 0)
+					(length 2.54)
+					(name "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 22.86 0)
+					(length 2.54)
+					(name "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 20.32 0)
+					(length 2.54)
+					(name "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 17.78 0)
+					(length 2.54)
+					(name "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 15.24 0)
+					(length 2.54)
+					(name "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 12.7 0)
+					(length 2.54)
+					(name "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 10.16 0)
+					(length 2.54)
+					(name "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 7.62 0)
+					(length 2.54)
+					(name "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -7.62 0)
+					(length 2.54)
+					(name "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -10.16 0)
+					(length 2.54)
+					(name "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -12.7 0)
+					(length 2.54)
+					(name "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -15.24 0)
+					(length 2.54)
+					(name "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -17.78 0)
+					(length 2.54)
+					(name "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -20.32 0)
+					(length 2.54)
+					(name "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -22.86 0)
+					(length 2.54)
+					(name "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -25.4 0)
+					(length 2.54)
+					(name "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -27.94 0)
+					(length 2.54)
+					(name "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -30.48 0)
+					(length 2.54)
+					(name "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -33.02 0)
+					(length 2.54)
+					(name "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -35.56 0)
+					(length 2.54)
+					(name "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -38.1 0)
+					(length 2.54)
+					(name "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -40.64 0)
+					(length 2.54)
+					(name "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -43.18 0)
+					(length 2.54)
+					(name "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -45.72 0)
+					(length 2.54)
+					(name "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -48.26 0)
+					(length 2.54)
+					(name "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -50.8 0)
+					(length 2.54)
+					(name "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -53.34 0)
+					(length 2.54)
+					(name "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -55.88 0)
+					(length 2.54)
+					(name "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -55.88 180)
+					(length 2.54)
+					(name "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -53.34 180)
+					(length 2.54)
+					(name "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -50.8 180)
+					(length 2.54)
+					(name "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -48.26 180)
+					(length 2.54)
+					(name "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -45.72 180)
+					(length 2.54)
+					(name "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -43.18 180)
+					(length 2.54)
+					(name "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -40.64 180)
+					(length 2.54)
+					(name "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -38.1 180)
+					(length 2.54)
+					(name "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -35.56 180)
+					(length 2.54)
+					(name "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -33.02 180)
+					(length 2.54)
+					(name "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -30.48 180)
+					(length 2.54)
+					(name "56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -27.94 180)
+					(length 2.54)
+					(name "57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -25.4 180)
+					(length 2.54)
+					(name "58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -22.86 180)
+					(length 2.54)
+					(name "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -20.32 180)
+					(length 2.54)
+					(name "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -17.78 180)
+					(length 2.54)
+					(name "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -15.24 180)
+					(length 2.54)
+					(name "62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -12.7 180)
+					(length 2.54)
+					(name "63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -10.16 180)
+					(length 2.54)
+					(name "64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 2.54)
+					(name "65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 2.54)
+					(name "66"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "66"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "67"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "67"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "68"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "68"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "69"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "69"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "70"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "70"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 180)
+					(length 2.54)
+					(name "71"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "71"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 10.16 180)
+					(length 2.54)
+					(name "72"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "72"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 12.7 180)
+					(length 2.54)
+					(name "73"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "73"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 15.24 180)
+					(length 2.54)
+					(name "74"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "74"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 17.78 180)
+					(length 2.54)
+					(name "75"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "75"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 20.32 180)
+					(length 2.54)
+					(name "76"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "76"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 22.86 180)
+					(length 2.54)
+					(name "77"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "77"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 25.4 180)
+					(length 2.54)
+					(name "78"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "78"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 27.94 180)
+					(length 2.54)
+					(name "79"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "79"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 30.48 180)
+					(length 2.54)
+					(name "80"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "80"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 33.02 180)
+					(length 2.54)
+					(name "81"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "81"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 35.56 180)
+					(length 2.54)
+					(name "82"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "82"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 38.1 180)
+					(length 2.54)
+					(name "83"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "83"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 40.64 180)
+					(length 2.54)
+					(name "84"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "84"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 43.18 180)
+					(length 2.54)
+					(name "85"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "85"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 45.72 180)
+					(length 2.54)
+					(name "86"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "86"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 48.26 180)
+					(length 2.54)
+					(name "87"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "87"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 50.8 180)
+					(length 2.54)
+					(name "88"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "88"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 53.34 180)
+					(length 2.54)
+					(name "89"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "89"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 55.88 180)
+					(length 2.54)
+					(name "90"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "90"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(no_connect
+		(at 153.67 45.72)
+		(uuid "0123df2b-1218-48d3-bc06-22e4405d1317")
+	)
+	(no_connect
+		(at 36.83 95.25)
+		(uuid "02f9fe8d-9258-4ab8-9422-fca9928416b4")
+	)
+	(no_connect
+		(at 147.32 77.47)
+		(uuid "031c38b9-0158-4d9a-91bf-dd9beeef46c1")
+	)
+	(no_connect
+		(at 162.56 153.67)
+		(uuid "0320b682-e277-45f8-9042-8151b2243435")
+	)
+	(no_connect
+		(at 120.65 30.48)
+		(uuid "0326923f-3904-4e9d-8a95-44cb2b5a5858")
+	)
+	(no_connect
+		(at 147.32 186.69)
+		(uuid "0333cf67-9460-481a-86de-f8452a04d943")
+	)
+	(no_connect
+		(at 147.32 143.51)
+		(uuid "05c4b636-f50a-452e-809a-0c2bcbc5108a")
+	)
+	(no_connect
+		(at 162.56 123.19)
+		(uuid "0768c99c-460d-46f4-a854-8661cad72caa")
+	)
+	(no_connect
+		(at 147.32 97.79)
+		(uuid "076be795-7066-4fe6-8f76-8fb51ea6e111")
+	)
+	(no_connect
+		(at 147.32 140.97)
+		(uuid "0aea26d7-ac8b-4f01-9d12-cf6b467d7a49")
+	)
+	(no_connect
+		(at 36.83 128.27)
+		(uuid "0d3fbff8-4484-42aa-8d6e-b5bca1dfb709")
+	)
+	
+	(no_connect
+		(at 36.83 100.33)
+		(uuid "0e56dbbe-e40b-4b04-b762-9c725a37e298")
+	)
+	(no_connect
+		(at 147.32 125.73)
+		(uuid "0eb5bea4-e32a-45c3-a3c5-c986805ab98a")
+	)
+	(no_connect
+		(at 36.83 123.19)
+		(uuid "0f8741a3-f24d-4249-a6dc-b0f6e8cbf65a")
+	)
+	
+	(no_connect
+		(at 36.83 105.41)
+		(uuid "1223f02d-ebc9-4d68-bab8-bc7bf8ac9213")
+	)
+	(no_connect
+		(at 118.11 30.48)
+		(uuid "168a91e8-7818-47a2-b6a6-8db334900781")
+	)
+	(no_connect
+		(at 162.56 156.21)
+		(uuid "170f0a25-1dfc-4293-9476-0aa512722d18")
+	)
+	
+	(no_connect
+		(at 147.32 95.25)
+		(uuid "1906475b-e75d-4bc0-9956-3f52ecc5afd5")
+	)
+	(no_connect
+		(at 147.32 90.17)
+		(uuid "1958287f-5e64-4a52-b2ea-0942836ca9df")
+	)
+	(no_connect
+		(at 52.07 72.39)
+		(uuid "199111c0-bd10-4694-8b12-209e7df4bab5")
+	)
+	(no_connect
+		(at 115.57 30.48)
+		(uuid "1a3240c7-a407-440a-8ac3-81dfd80ecf85")
+	)
+	(no_connect
+		(at 36.83 156.21)
+		(uuid "1b8068ab-15f9-4e0b-88da-18818f5ff56b")
+	)
+	(no_connect
+		(at 52.07 163.83)
+		(uuid "1f52c1f8-fddf-44c5-936d-7294d4d2c23f")
+	)
+	(no_connect
+		(at 162.56 138.43)
+		(uuid "20236eb3-819a-4f62-ba85-ca3439df3673")
+	)
+	(no_connect
+		(at 36.83 153.67)
+		(uuid "206d920f-1d14-4426-99f4-1635bf67fead")
+	)
+	(no_connect
+		(at 130.81 30.48)
+		(uuid "20a2f867-3115-4d5e-8beb-aa28ac878690")
+	)
+	(no_connect
+		(at 138.43 45.72)
+		(uuid "21962779-c40e-44bd-b7b9-a906faedba39")
+	)
+	(no_connect
+		(at 147.32 161.29)
+		(uuid "232c7e5b-fddf-4544-9910-fa7c5b842dca")
+	)
+	(no_connect
+		(at 52.07 115.57)
+		(uuid "24664e68-48fb-491f-a297-7e556271dfc8")
+	)
+	(no_connect
+		(at 148.59 45.72)
+		(uuid "24803bb1-7da5-4763-811b-9ae0ec84c157")
+	)
+	(no_connect
+		(at 97.79 30.48)
+		(uuid "26182ff6-6013-417f-9d85-b8a4d4ce486b")
+	)
+	(no_connect
+		(at 162.56 168.91)
+		(uuid "26e0b5ce-948b-449a-8117-0d9b949ca984")
+	)
+	(no_connect
+		(at 36.83 148.59)
+		(uuid "2a4f6b8e-b157-466e-b71c-4dea85f79895")
+	)
+	(no_connect
+		(at 162.56 97.79)
+		(uuid "2a558e9b-5826-4f52-b75d-6df78137cdc7")
+	)
+	(no_connect
+		(at 162.56 133.35)
+		(uuid "2d832b69-910b-4886-be17-4577c73bcef0")
+	)
+	(no_connect
+		(at 52.07 97.79)
+		(uuid "2e3c3cd5-8faf-4dc7-87c5-dbaaa846dfbb")
+	)
+	(no_connect
+		(at 147.32 123.19)
+		(uuid "2ee6f674-9a44-485c-a487-536759ea32fe")
+	)
+	(no_connect
+		(at 36.83 166.37)
+		(uuid "2f5bf7f8-2a17-4150-a0c9-3350b11b2ba2")
+	)
+	
+	(no_connect
+		(at 36.83 80.01)
+		(uuid "305c4cc6-4a50-4729-880f-29229d83576e")
+	)
+	(no_connect
+		(at 52.07 146.05)
+		(uuid "308b9a82-1e40-4aeb-8785-a0c824e28133")
+	)
+	(no_connect
+		(at 147.32 138.43)
+		(uuid "341b10a3-ad9d-4c92-88f1-7ac1e70b5cf8")
+	)
+	(no_connect
+		(at 125.73 30.48)
+		(uuid "355cf781-c370-4c5b-857c-3541c6f6603b")
+	)
+	(no_connect
+		(at 52.07 148.59)
+		(uuid "37072dbb-a85c-49e6-aedb-1678b6970835")
+	)
+	(no_connect
+		(at 52.07 153.67)
+		(uuid "37643bb4-07f1-4e08-b34d-0a5ed7d53ea9")
+	)
+	(no_connect
+		(at 36.83 97.79)
+		(uuid "37b5a12d-3c4c-45ec-93e6-c3193a38e316")
+	)
+	(no_connect
+		(at 36.83 133.35)
+		(uuid "393ca110-dc78-416e-aa1d-a7bb2359b3b1")
+	)
+	
+	(no_connect
+		(at 162.56 140.97)
+		(uuid "3a279adc-3145-4c5f-a5ba-bae9aa806cd3")
+	)
+	(no_connect
+		(at 52.07 125.73)
+		(uuid "3bc51593-8e89-47a8-850a-e62325b72ef1")
+	)
+	(no_connect
+		(at 147.32 176.53)
+		(uuid "3d3063d5-123f-457f-b92c-5926deae57dc")
+	)
+	
+	(no_connect
+		(at 147.32 153.67)
+		(uuid "3f866b7e-0730-42f5-af51-8c10d8d40a98")
+	)
+	(no_connect
+		(at 147.32 128.27)
+		(uuid "3fada171-d463-4766-a26a-7f0059c3c45a")
+	)
+	
+	(no_connect
+		(at 162.56 176.53)
+		(uuid "4849e338-506b-43ca-ad3a-bdee0a187e77")
+	)
+	
+	(no_connect
+		(at 36.83 146.05)
+		(uuid "489f43cc-d365-4dfa-aa87-5dc9e9c3202f")
+	)
+	
+	(no_connect
+		(at 52.07 179.07)
+		(uuid "4b26a5ad-a362-41f5-84b5-68574b6231bb")
+	)
+	
+	(no_connect
+		(at 147.32 168.91)
+		(uuid "4ce2b138-c241-4eb3-9453-7400f02b5aa9")
+	)
+	(no_connect
+		(at 147.32 146.05)
+		(uuid "4d1c306a-4c11-4526-a3be-e994088e4f00")
+	)
+	(no_connect
+		(at 72.39 45.72)
+		(uuid "4eba979d-1d52-4e2d-aade-70c36a17f898")
+	)
+	(no_connect
+		(at 147.32 82.55)
+		(uuid "4edecbeb-4a64-47c2-9441-a8f0a88cb5e3")
+	)
+	(no_connect
+		(at 80.01 45.72)
+		(uuid "4f4060be-3796-463d-ba25-979ae1e60209")
+	)
+	(no_connect
+		(at 36.83 171.45)
+		(uuid "50118b48-1817-49f5-b7ef-434750ff468c")
+	)
+	(no_connect
+		(at 162.56 130.81)
+		(uuid "511b369d-de6c-4531-a7b1-6c89d5f33c64")
+	)
+	(no_connect
+		(at 147.32 100.33)
+		(uuid "513d0a38-623f-4adc-99ef-2a5d6e9683cf")
+	)
+	(no_connect
+		(at 36.83 102.87)
+		(uuid "5542e865-459b-460d-ab35-8a897b58719a")
+	)
+	(no_connect
+		(at 162.56 163.83)
+		(uuid "555ffc00-a91b-4bc1-8928-c060d9f91a6d")
+	)
+	(no_connect
+		(at 162.56 143.51)
+		(uuid "576b60f2-a25a-4796-836f-b85e3d56e0f2")
+	)
+	
+	(no_connect
+		(at 52.07 123.19)
+		(uuid "57d17b6c-f8aa-49aa-83ff-664aa0e3f73e")
+	)
+	(no_connect
+		(at 140.97 30.48)
+		(uuid "580c3fcb-6c93-4896-b3ef-74f490b8f7d7")
+	)
+	(no_connect
+		(at 64.77 45.72)
+		(uuid "5916da72-47b2-4529-be0a-2b97568b67da")
+	)
+	(no_connect
+		(at 36.83 74.93)
+		(uuid "592653c4-3e9e-4fe7-8c02-461a178bc28d")
+	)
+	
+	(no_connect
+		(at 146.05 30.48)
+		(uuid "59c7159a-0d73-40ee-bb1c-7de4d05de3d2")
+	)
+	(no_connect
+		(at 147.32 181.61)
+		(uuid "5a782ed3-350b-4e58-a5ae-38731d66e828")
+	)
+	(no_connect
+		(at 107.95 45.72)
+		(uuid "5cfb6483-a753-4e80-98c0-36984d510c06")
+	)
+	(no_connect
+		(at 162.56 158.75)
+		(uuid "5d7eb392-f929-4c8d-a5af-39e17f3889a7")
+	)
+	
+	(no_connect
+		(at 123.19 45.72)
+		(uuid "628a600b-2db0-48a7-b2b9-c8e8edfe7baf")
+	)
+	
+	(no_connect
+		(at 52.07 138.43)
+		(uuid "63c31487-77ce-4933-a8f0-f6a798f6b214")
+	)
+	(no_connect
+		(at 147.32 80.01)
+		(uuid "65cd4464-4732-42f8-88bd-62c5502a0c9f")
+	)
+	(no_connect
+		(at 162.56 120.65)
+		(uuid "6c0d1f87-1f9d-4823-81e9-df1f3ed33c8a")
+	)
+	(no_connect
+		(at 52.07 102.87)
+		(uuid "6dad14e2-5a88-4022-b146-256b44fdc779")
+	)
+	(no_connect
+		(at 147.32 158.75)
+		(uuid "6dc46857-5d62-4696-a2cf-2a150bbc671f")
+	)
+	
+	(no_connect
+		(at 36.83 110.49)
+		(uuid "6f9dc8cb-9263-409e-b59c-d50de92a0aa6")
+	)
+	(no_connect
+		(at 162.56 166.37)
+		(uuid "7240940f-1593-4c2e-9e36-8e90bf03bd56")
+	)
+	(no_connect
+		(at 36.83 92.71)
+		(uuid "769d42b3-f1f7-4bd7-869d-21a39c820f0c")
+	)
+	(no_connect
+		(at 162.56 179.07)
+		(uuid "76ca6536-e3cd-4094-a503-9e2143933cd8")
+	)
+	(no_connect
+		(at 128.27 30.48)
+		(uuid "775146c0-56a5-4ed6-a5fc-54251c541bb7")
+	)
+	
+	(no_connect
+		(at 147.32 189.23)
+		(uuid "7875aebc-5ee8-49b7-9fb0-a8d2dcf2de2d")
+	)
+	(no_connect
+		(at 52.07 161.29)
+		(uuid "79e87f7c-45f5-4892-b89a-0c04f43b801a")
+	)
+	(no_connect
+		(at 52.07 30.48)
+		(uuid "7cafbb60-1e8b-4b41-a689-8908db7c060d")
+	)
+	(no_connect
+		(at 151.13 30.48)
+		(uuid "7dc3d703-774f-4cee-bab9-c789f09f1c0d")
+	)
+	(no_connect
+		(at 82.55 30.48)
+		(uuid "7de70ac7-5569-46d3-847e-b0023621c348")
+	)
+	
+	
+	(no_connect
+		(at 147.32 113.03)
+		(uuid "7fbc1d20-bde3-402b-9c03-00070664cb13")
+	)
+	(no_connect
+		(at 162.56 135.89)
+		(uuid "81735288-af4b-4cc1-8d03-eef808b35eea")
+	)
+	(no_connect
+		(at 147.32 179.07)
+		(uuid "829dca51-5def-4838-9349-31362b680d51")
+	)
+	(no_connect
+		(at 105.41 45.72)
+		(uuid "83119c72-8922-498e-b1ec-1f7492496d31")
+	)
+	(no_connect
+		(at 52.07 87.63)
+		(uuid "842b30f3-76ba-407c-8524-fcbe8f2292b6")
+	)
+	(no_connect
+		(at 162.56 184.15)
+		(uuid "86705466-c9b6-42cb-9428-2e7ff0656e2f")
+	)
+	(no_connect
+		(at 52.07 118.11)
+		(uuid "8b56cdc8-0eaf-4e28-a01c-a7c3ebe3c1c7")
+	)
+	(no_connect
+		(at 36.83 85.09)
+		(uuid "8c13b95c-98bd-4bde-bea7-1dcd17b16417")
+	)
+	(no_connect
+		(at 52.07 168.91)
+		(uuid "8f85ffe4-ebab-4afc-9986-27c628087a7a")
+	)
+	(no_connect
+		(at 36.83 87.63)
+		(uuid "8ffd195f-4bd9-4c11-80fd-4e66721fe9f9")
+	)
+	(no_connect
+		(at 36.83 158.75)
+		(uuid "90886fcd-3b3e-405d-a877-b45302f84246")
+	)
+	(no_connect
+		(at 147.32 163.83)
+		(uuid "91acf45d-4d2a-4c1d-b665-04e501d3959f")
+	)
+	(no_connect
+		(at 147.32 184.15)
+		(uuid "94effdb3-c404-4894-92ed-4ba87d0abc31")
+	)
+	(no_connect
+		(at 147.32 92.71)
+		(uuid "9563450f-09ee-4f51-aa60-01efa98884cb")
+	)
+	(no_connect
+		(at 52.07 92.71)
+		(uuid "97e45886-f404-48d7-b0ae-dbc8ff636bf5")
+	)
+	(no_connect
+		(at 36.83 130.81)
+		(uuid "98caf229-f551-42a4-b0a7-265a107571ea")
+	)
+	
+	(no_connect
+		(at 36.83 82.55)
+		(uuid "9a50e20f-5acf-4032-942f-ea1e4ea198cf")
+	)
+	(no_connect
+		(at 162.56 173.99)
+		(uuid "9e54b613-26b8-4712-ad9f-0e78338f84f2")
+	)
+	
+	
+	
+	(no_connect
+		(at 143.51 30.48)
+		(uuid "a1a56037-8a07-4ab5-9284-17b509a05923")
+	)
+	(no_connect
+		(at 147.32 173.99)
+		(uuid "a2dbbc41-deba-4277-901a-398c0b4b40bd")
+	)
+	(no_connect
+		(at 85.09 45.72)
+		(uuid "a40df428-8d1d-4295-8936-d4f07a2a2b88")
+	)
+	(no_connect
+		(at 52.07 140.97)
+		(uuid "a68d381b-bec6-44a0-ae2c-d514c02a9785")
+	)
+	(no_connect
+		(at 162.56 189.23)
+		(uuid "a77ab9f0-5599-430a-b963-2e4c68630c5a")
+	)
+	(no_connect
+		(at 133.35 30.48)
+		(uuid "a90490cb-88ea-42a1-89a0-e1f5e4f6357b")
+	)
+	(no_connect
+		(at 36.83 115.57)
+		(uuid "a9ddaaa4-77a3-49b4-95e9-7dce9be8aa51")
+	)
+	(no_connect
+		(at 52.07 113.03)
+		(uuid "ab3ac7e4-eb26-4b3c-940e-20108896579f")
+	)
+	(no_connect
+		(at 147.32 110.49)
+		(uuid "ac1b6ac6-5b04-45f4-b217-300d7d3ffe9d")
+	)
+	(no_connect
+		(at 52.07 77.47)
+		(uuid "ae44df09-2cf2-4cce-868c-59268e57e06f")
+	)
+	(no_connect
+		(at 162.56 128.27)
+		(uuid "ae56b468-c148-4d90-82d5-eb878007fd5b")
+	)
+	(no_connect
+		(at 147.32 118.11)
+		(uuid "b20d90dc-97be-418b-ad85-09bd20b8f766")
+	)
+	(no_connect
+		(at 80.01 30.48)
+		(uuid "b5178f63-2237-4fb7-bbd6-f70efe4acb82")
+	)
+	(no_connect
+		(at 36.83 163.83)
+		(uuid "b74de358-0764-488e-9908-e9712e86b3bc")
+	)
+	(no_connect
+		(at 162.56 181.61)
+		(uuid "b7dc3e42-055d-4c04-a78e-e97ddc6d88a9")
+	)
+	(no_connect
+		(at 36.83 176.53)
+		(uuid "b87efb7b-ee19-45b9-a0f1-b4763fac4c79")
+	)
+	(no_connect
+		(at 87.63 30.48)
+		(uuid "b95f591d-0dc3-4c1b-b868-e6ca890b857e")
+	)
+	(no_connect
+		(at 52.07 133.35)
+		(uuid "b9630395-4754-4fc7-8746-3ebd9bf0ad06")
+	)
+	(no_connect
+		(at 113.03 30.48)
+		(uuid "bf039872-2b28-4231-846a-0d65242e47f8")
+	)
+	(no_connect
+		(at 69.85 45.72)
+		(uuid "c03ccbee-53fd-4c7e-a901-42c5fb25274f")
+	)
+	(no_connect
+		(at 147.32 171.45)
+		(uuid "c12c3a1d-29bc-4fa1-9518-8aa2095d6b17")
+	)
+	(no_connect
+		(at 162.56 113.03)
+		(uuid "c177fdbe-65f3-44c2-a46a-e257cdc363e1")
+	)
+	(no_connect
+		(at 147.32 115.57)
+		(uuid "c2036b21-1032-4168-8ad6-fafa723410a0")
+	)
+	(no_connect
+		(at 162.56 146.05)
+		(uuid "c49a0b93-5120-4020-8915-87ac94c7634e")
+	)
+	(no_connect
+		(at 36.83 140.97)
+		(uuid "c59c002c-d095-4465-b0d4-6db630c2a3c2")
+	)
+	(no_connect
+		(at 105.41 30.48)
+		(uuid "c5d3525d-bae0-451e-86e9-d619380f370d")
+	)
+	(no_connect
+		(at 162.56 161.29)
+		(uuid "c62a9e81-23db-44ac-8198-466fe3925147")
+	)
+	(no_connect
+		(at 113.03 45.72)
+		(uuid "c791ec7f-28f1-4f94-b9a1-04bc27124524")
+	)
+	(no_connect
+		(at 36.83 173.99)
+		(uuid "c8f01cd3-877f-403f-880a-144f6f8ea995")
+	)
+	(no_connect
+		(at 52.07 156.21)
+		(uuid "ca19e2aa-0d57-4bb3-9ce6-d9cc77ec220f")
+	)
+	(no_connect
+		(at 36.83 179.07)
+		(uuid "cc1edd6e-a2bc-4df3-a11d-c49aa364d58a")
+	)
+	(no_connect
+		(at 162.56 118.11)
+		(uuid "ccea9e11-f077-4453-9e61-93ca1b5b18a8")
+	)
+	(no_connect
+		(at 147.32 87.63)
+		(uuid "cd1f8875-9ab6-4c54-9e35-29a23cd7b5c0")
+	)
+	(no_connect
+		(at 147.32 148.59)
+		(uuid "ce5f23e2-a5e6-4a6e-84e6-9febf21d38ad")
+	)
+	(no_connect
+		(at 36.83 90.17)
+		(uuid "d0d07e05-b74a-4c9b-aebd-ba6e32e58559")
+	)
+	(no_connect
+		(at 143.51 45.72)
+		(uuid "d0f72c36-f6c4-4560-92ac-c830797c3af9")
+	)
+	(no_connect
+		(at 148.59 30.48)
+		(uuid "d362dae2-bdd2-49a4-ae4f-cf17d208e7dd")
+	)
+	(no_connect
+		(at 110.49 30.48)
+		(uuid "d3bd3700-7dcf-4c22-b5ca-5e14e2c43eda")
+	)
+	
+	(no_connect
+		(at 36.83 138.43)
+		(uuid "d421afa6-a2f5-4234-8015-ae184a175983")
+	)
+	(no_connect
+		(at 67.31 30.48)
+		(uuid "d452d39f-cf33-4254-8c00-bccaaa50b8fe")
+	)
+	(no_connect
+		(at 156.21 30.48)
+		(uuid "d56f97f7-b7e8-485d-be07-95bf9503ceaf")
+	)
+	(no_connect
+		(at 36.83 77.47)
+		(uuid "d82803a0-726a-429c-8a00-64708b230e54")
+	)
+	(no_connect
+		(at 72.39 30.48)
+		(uuid "d9b5d604-e691-47d8-9828-7690e3b2a2b8")
+	)
+	(no_connect
+		(at 52.07 181.61)
+		(uuid "d9bff4f5-81c1-44fe-9af3-ce09b787616d")
+	)
+	(no_connect
+		(at 52.07 130.81)
+		(uuid "db693fbf-d2e4-4019-8260-9ecf6e6fc753")
+	)
+	(no_connect
+		(at 36.83 161.29)
+		(uuid "dcea8c94-0cad-428f-9e40-94939697d8d9")
+	)
+	(no_connect
+		(at 162.56 102.87)
+		(uuid "dda6c0dd-bfd2-465a-bf54-ca211b967cc0")
+	)
+	(no_connect
+		(at 162.56 107.95)
+		(uuid "ddd25b8a-7d9e-4a7c-b658-48785fb23575")
+	)
+	(no_connect
+		(at 36.83 168.91)
+		(uuid "e01f8e71-30a8-4c07-b86b-f7426579f016")
+	)
+	(no_connect
+		(at 147.32 166.37)
+		(uuid "e221dc70-4c05-4bc6-8a7a-f0ddf538ca16")
+	)
+	(no_connect
+		(at 133.35 45.72)
+		(uuid "e3d63fa7-4920-4531-952b-f96cf1b46d9c")
+	)
+	(no_connect
+		(at 153.67 30.48)
+		(uuid "e74ef3f7-1836-4ada-86be-58ccc22282d8")
+	)
+	(no_connect
+		(at 52.07 171.45)
+		(uuid "e87d7a07-64cb-41eb-bb37-2cfd3954babb")
+	)
+	(no_connect
+		(at 128.27 45.72)
+		(uuid "e90abeef-668b-4a32-a359-e3b0ba837014")
+	)
+	(no_connect
+		(at 158.75 45.72)
+		(uuid "eaac4197-dd99-48c7-9fa3-85cb33b4ba73")
+	)
+	(no_connect
+		(at 57.15 30.48)
+		(uuid "ebc8fd4e-1c3e-480b-afca-ef25a375f699")
+	)
+	(no_connect
+		(at 158.75 30.48)
+		(uuid "edde99b2-4daa-427c-bfcf-d80645468b4d")
+	)
+	(no_connect
+		(at 102.87 30.48)
+		(uuid "ef6bc64b-52ef-4d87-a27f-319a0a909b0b")
+	)
+	(no_connect
+		(at 36.83 181.61)
+		(uuid "ef993236-e47a-4420-8db4-690ac177622f")
+	)
+	(no_connect
+		(at 36.83 125.73)
+		(uuid "f2960f24-95b3-405d-be12-a2a138b0be03")
+	)
+	(no_connect
+		(at 52.07 107.95)
+		(uuid "f3201d67-3ebc-4188-8cfc-c94574e3d2f0")
+	)
+	(no_connect
+		(at 162.56 151.13)
+		(uuid "f33912d0-2af5-439d-8d31-94e3e944a9c8")
+	)
+	(no_connect
+		(at 162.56 148.59)
+		(uuid "f37159fb-8cde-4add-921f-79d68d0d070d")
+	)
+	(no_connect
+		(at 36.83 72.39)
+		(uuid "f5780e96-7b82-4719-b4bf-eb0be3b25ffc")
+	)
+	
+	(no_connect
+		(at 52.07 176.53)
+		(uuid "f695c0ed-f696-433c-8c9c-5c61bc79ce26")
+	)
+	(no_connect
+		(at 36.83 107.95)
+		(uuid "f71baaf5-aadd-40bb-8678-672a559ac78d")
+	)
+	(no_connect
+		(at 147.32 135.89)
+		(uuid "f75df908-aa47-426b-b237-5fdbf61158f8")
+	)
+	(no_connect
+		(at 147.32 130.81)
+		(uuid "f77204cd-bb29-4da6-99e4-763fe721b733")
+	)
+	
+	(no_connect
+		(at 147.32 85.09)
+		(uuid "faeda7c8-49ba-4c38-8749-eb872054df0e")
+	)
+	
+	(global_label "SD_CLK"
+		(shape passive)
+		(at 52.07 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0fe9be49-487b-47ee-afa1-2c5bdee8b5b1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.9591 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ONOFF"
+		(shape passive)
+		(at 36.83 118.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1cd422f5-239e-4f01-8b95-03b082cbf26d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 28.7874 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 115.57 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "298357a8-aa6d-464a-82dd-4f1605fcd135")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.57 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 125.73 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2daace49-2580-4883-8e0f-bc5d02f4c79f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_CD"
+		(shape passive)
+		(at 52.07 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e6b17d1-a169-40b3-a63e-eb69b4571695")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.931 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BOOT_CFG13"
+		(shape passive)
+		(at 162.56 125.73 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30d64e10-7f2f-44a2-af71-e18760b098e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.3477 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SD_D0"
+		(shape passive)
+		(at 52.07 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33404d92-43aa-48e0-afc7-5fd95d3dcfc1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.8705 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 140.97 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36f27733-d83d-4c48-b04a-9183733c145e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.97 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 151.13 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3c51d3a4-3412-4014-8ce1-dd9f5bc14725")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.13 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB1_DP"
+		(shape passive)
+		(at 95.25 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6758fb28-1ca3-44d9-aad0-edec90e6a6ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.25 56.121 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_D3"
+		(shape passive)
+		(at 52.07 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "688516d7-a342-479b-8212-d2eb99af8fe2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.8705 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB2_VBUS"
+		(shape passive)
+		(at 95.25 30.48 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7529fb82-c5d1-47aa-9989-5690eb1d3ba4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.25 17.7204 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 130.81 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7718b331-6692-48b2-8c9a-864dcf5a4084")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB1_DN"
+		(shape passive)
+		(at 100.33 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "799d52c5-9450-4f9c-a14c-e8e082fa7acc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.33 56.1815 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 135.89 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8aabfcbf-1c39-46b4-b9d1-798f8296d315")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.89 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 156.21 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8be3f12e-7ab0-456f-ba88-3e2458197a04")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "BOOT_MODE0"
+		(shape passive)
+		(at 147.32 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93ad8b1e-621e-402a-bafa-d317fdcfe4b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.1695 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB2_DP"
+		(shape passive)
+		(at 49.53 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "977ad991-108f-4730-983f-886d8f98bbd9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 56.121 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 110.49 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "978a3208-d22b-4266-8f20-47c3076b247b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_D2"
+		(shape passive)
+		(at 52.07 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99bc30f0-f574-4699-b2f0-a8f0c2ce82a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.8705 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB2_DN"
+		(shape passive)
+		(at 54.61 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9c994563-f62c-4244-a8ac-4d08cfb0620c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 56.1815 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_D1"
+		(shape passive)
+		(at 52.07 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ab0475f1-3b5d-4014-9198-98272002555f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.8705 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 146.05 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b1bd2026-8db6-45ff-a4b5-242ca15b4f43")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.05 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "UART1_RX"
+		(shape passive)
+		(at 162.56 82.55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "befc98f7-de74-4006-87aa-e61207b3be60")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.7472 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SD_CMD"
+		(shape passive)
+		(at 52.07 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cdac597e-3130-49a2-ba89-7616c4d563f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 61.3824 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BOOT_MODE1"
+		(shape passive)
+		(at 147.32 102.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e33746f8-a9e1-49a2-b67e-dc56985948e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.1695 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "UART1_TX"
+		(shape passive)
+		(at 162.56 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ea8420e6-df8c-4cda-bd0a-a0d8d23e567b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.4448 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape passive)
+		(at 36.83 135.89 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ef0b495a-ce25-4d3a-8dc4-02c2e37f8f0e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 31.4485 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "NVCC_SD"
+		(shape passive)
+		(at 52.07 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f90d8ddc-603a-4d0e-83aa-afe9458b313e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.3501 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "5V"
+		(shape passive)
+		(at 97.79 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f9599a42-88a8-409c-965f-a7094e186781")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.79 58.4796 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 120.65 45.72 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fbd2c406-226a-4e06-9c24-73da2b114ac6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 52.0087 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 77.47 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "018e1996-85ca-4b65-855e-4c9c41318aeb")
+		(property "Reference" "#PWR028"
+			(at 77.47 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 77.47 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 77.47 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4667859-6845-4647-8afe-210b273b17e3")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "145d84f3-3d6c-4c2a-8f13-a6e1cb43839d")
+		(property "Reference" "#PWR016"
+			(at 140.97 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ac35b0d-4c8c-41a9-99f3-167c706713ad")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 138.43 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1484e0bd-48af-4bdb-8221-1003426c7e89")
+		(property "Reference" "#PWR022"
+			(at 138.43 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.43 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 138.43 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ecb42b0b-b7ae-4d2e-bf03-35b4f34a25ec")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "18dd6acc-40e1-45fe-86e3-3f7e4d92223d")
+		(property "Reference" "#PWR029"
+			(at 74.93 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c865c59d-e03c-4c78-a48d-a366c9cca80b")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 36.83 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "208edd04-1cdb-42db-b512-d23dfffd9ed2")
+		(property "Reference" "#PWR02"
+			(at 30.48 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 36.83 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37c758a6-46a6-46cb-a5da-861048507d96")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e26b732-1665-4d4a-b7f2-af6c60aa2d89")
+		(property "Reference" "#PWR020"
+			(at 168.91 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 162.56 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70fe1614-b700-4225-8dc2-a755102d8e01")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 151.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "354f019b-738e-45f0-ae59-52c4fe2f890e")
+		(property "Reference" "#PWR08"
+			(at 58.42 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 151.1299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12547215-4057-4ed5-809a-ed2c06fa893b")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 107.95 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37d78c20-24c7-4e12-b60a-c5d65b2f0891")
+		(property "Reference" "#PWR025"
+			(at 107.95 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d7c7cec-8ed4-479f-86a3-30745b8af803")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 158.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c750be3-1ab0-4fa1-b8fb-763d40f9fb67")
+		(property "Reference" "#PWR07"
+			(at 58.42 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 158.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64abd1dc-86a9-4fee-8f55-510f3d880c10")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40abd27f-18a6-436d-b6ea-0411ae55eb9f")
+		(property "Reference" "#PWR013"
+			(at 58.42 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a21e6eba-f7e8-4513-a67f-7ad6acc87512")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 82.55 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "470334b1-7c0d-4771-acd3-88f74a1e6983")
+		(property "Reference" "#PWR014"
+			(at 58.42 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 82.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9118f1f6-e332-43dc-80c3-24533adea79b")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 104.14 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a1b47f4-55e2-4158-aea2-2267f6ef41cd")
+		(property "Reference" "#FLG01"
+			(at 104.14 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 104.14 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25367350-be00-4ce0-8b38-9fdf08619577")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 133.35 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b30c323-5204-4cad-9d9e-49f30d3ba8ae")
+		(property "Reference" "#PWR017"
+			(at 140.97 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdd8abec-3cb4-40d4-a2bc-f3c5df3bb007")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5300de29-bbbf-4be3-a618-0957cb2c7d54")
+		(property "Reference" "#PWR035"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6096af97-ff2f-4e58-b04d-14ec698fa65c")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 118.11 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53149a27-7ab6-405e-9c3e-f7170c48ffbb")
+		(property "Reference" "#PWR036"
+			(at 118.11 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 118.11 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02f737ca-cbac-4788-bafc-82d0a10c31ad")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 92.71 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64e3e970-890a-455e-bb04-28cc968ff0c4")
+		(property "Reference" "#PWR021"
+			(at 168.91 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 162.56 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a92b38a-2481-44ed-9059-b3a156b6f163")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f47261d-df4a-418b-8efb-698290ee6d1a")
+		(property "Reference" "#PWR012"
+			(at 58.42 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdf91274-1bf8-41c8-8f4b-866f09864724")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 36.83 113.03 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "72842e89-e194-4303-9cdc-a8e8d642b985")
+		(property "Reference" "#PWR01"
+			(at 30.48 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 36.83 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf3872ec-0327-44a2-91a6-c336658b79a8")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74017a2c-b3b8-4e19-9e29-5335e72e5639")
+		(property "Reference" "#PWR010"
+			(at 58.42 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 135.8899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fccd26ba-1fab-4628-a97a-0470960a864c")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 123.19 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7a5385c2-a3fc-4259-b214-85bed4e9170d")
+		(property "Reference" "#PWR024"
+			(at 123.19 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dd97b7c-1b86-48b4-87ad-d6706b8ff7d5")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 171.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8112b6e9-d850-4b2b-a3aa-476db17be5a8")
+		(property "Reference" "#PWR019"
+			(at 168.91 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 171.4499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 162.56 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "daaf4877-595d-4e82-b756-8366352115ed")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 135.89 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8977f501-a03b-41ac-9e5e-11f2a77519c5")
+		(property "Reference" "#PWR023"
+			(at 135.89 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 135.89 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 135.89 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "305128cb-ea4c-4b04-99c8-90eb5a1e6f88")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 59.69 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ca2bb5b-a9d0-4cfe-b81a-f9d97352af9f")
+		(property "Reference" "#PWR032"
+			(at 59.69 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 59.69 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 59.69 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b33f35c9-696d-42e4-bbcc-be61229bc5a5")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 36.83 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ce0e46c-405d-4fb2-b9b6-f0798d35a090")
+		(property "Reference" "#PWR04"
+			(at 30.48 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 151.1299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 36.83 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df5f71cc-dcb6-4a53-a899-b536cff89796")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 100.33 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ce2e55a-2c2e-4a2c-933f-a6dd12fe1815")
+		(property "Reference" "#PWR026"
+			(at 100.33 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 100.33 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 100.33 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "342d3e43-1ac0-4c85-a2f1-42613c63223f")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 143.51 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "971d6e80-13d6-4546-980c-841d9ba2ba46")
+		(property "Reference" "#PWR09"
+			(at 58.42 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b50907dc-c9b8-40bf-8027-7947008331cc")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 128.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab0084f4-2d83-44e4-884c-af7efc7bdb74")
+		(property "Reference" "#PWR011"
+			(at 58.42 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 128.2699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a612676-2332-41aa-a32e-b8f09d6fae72")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 46.99 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b04852e5-a0d1-4538-b935-035e0afb2e2d")
+		(property "Reference" "#PWR031"
+			(at 46.99 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 46.99 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 46.99 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46d3a671-7d30-465f-bd55-e0a015c6aab5")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 186.69 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b129f4fa-255e-4700-839c-6641989141fc")
+		(property "Reference" "#PWR018"
+			(at 168.91 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 186.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 162.56 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ad4acfa-95fa-48d2-b19f-4bb3eca9525f")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b746b2d3-566f-441e-8a3c-d08e56446371")
+		(property "Reference" "#PWR027"
+			(at 92.71 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36b52802-0a83-45c1-b406-c45d0577c514")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9fcdfd7-3446-4aea-a8e4-c041ac43a9a8")
+		(property "Reference" "#PWR030"
+			(at 62.23 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 62.23 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 62.23 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e2f9de8-6ca0-4303-9e9f-747fd11fe5a9")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 90.17 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5a7e3c1-da41-4d54-b4d0-dd0615430169")
+		(property "Reference" "#PWR034"
+			(at 90.17 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 90.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9ae1eaf-f807-466c-bf6f-1d6e7fade45f")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 166.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7e97cb1-cd4e-4a55-b2ba-68a6623c2fb6")
+		(property "Reference" "#PWR06"
+			(at 58.42 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 166.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de390470-4759-49c3-8e2f-ddc171e06599")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 36.83 143.51 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dab78b07-cc4c-4c28-bd63-94bf99cd3afb")
+		(property "Reference" "#PWR03"
+			(at 30.48 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 36.83 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da50cfa1-e672-4cd0-b79e-78f6bc729d04")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc420c48-a9f6-4094-ad4f-877a28f9a875")
+		(property "Reference" "#PWR05"
+			(at 58.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 173.9899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91e1a8ad-599a-4e4d-b4be-be3b6f6ce8ed")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dart:DF40HC")
+		(at 102.87 38.1 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ddf3b0aa-4bfe-47f9-a003-d5076a6e659e")
+		(property "Reference" "J3"
+			(at 43.18 36.8299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "DF40HC"
+			(at 43.18 39.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Hirose_DF40:Hirose_DF40HC(3.0)-90DS-0.4V_2x45_P0.4mm"
+			(at 39.37 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2889860.pdf"
+			(at 36.83 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HRS(广濑)"
+			(at 34.29 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DF40HC(3.0)-90DS-0.4V(51)"
+			(at 31.75 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2889860"
+			(at 29.21 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "68"
+			(uuid "32e88c0f-d8ac-4333-bcaf-cc1f19f12acd")
+		)
+		(pin "70"
+			(uuid "776b1f68-8e77-432f-8643-0402a6e9eb37")
+		)
+		(pin "27"
+			(uuid "700ed26e-38b9-414a-974b-dd508daa2d99")
+		)
+		(pin "20"
+			(uuid "b62aaf90-27f3-4a34-a531-9581efeee2a9")
+		)
+		(pin "19"
+			(uuid "8ec18890-7253-44f6-9e87-d80dd26a9ce9")
+		)
+		(pin "76"
+			(uuid "be04b433-4503-432e-b450-81b7b2b0e98d")
+		)
+		(pin "31"
+			(uuid "a0a921df-27aa-46ee-a1b1-e7727ecce176")
+		)
+		(pin "18"
+			(uuid "47775dda-b878-4aef-997f-ef72f24e5ffa")
+		)
+		(pin "29"
+			(uuid "a70c7a78-d216-4ce0-9e0c-eb0271fb1572")
+		)
+		(pin "21"
+			(uuid "b1bdc535-0524-4650-a732-88c30cbdbc98")
+		)
+		(pin "22"
+			(uuid "91d616e1-2926-42b0-aabe-083aacef796d")
+		)
+		(pin "28"
+			(uuid "7bce033a-9454-488f-9eea-03469f2a1d89")
+		)
+		(pin "23"
+			(uuid "3e212675-82bf-4c3a-b863-481f73c16011")
+		)
+		(pin "30"
+			(uuid "ec839fdd-e32d-4b9f-a5f3-f047bf7e74c6")
+		)
+		(pin "26"
+			(uuid "10ffd149-ec35-4bf0-a305-58060fc60ec4")
+		)
+		(pin "72"
+			(uuid "3ab1500b-2329-442c-a437-3fe139d1e3a1")
+		)
+		(pin "73"
+			(uuid "6c99f539-5d10-48b1-b2cb-8ad2785535d6")
+		)
+		(pin "32"
+			(uuid "b73fbf1f-e1d3-43f6-b862-61e1eeca56b9")
+		)
+		(pin "74"
+			(uuid "ba07c8be-7e40-45a5-995a-a52be0402dde")
+		)
+		(pin "75"
+			(uuid "d1280bea-aa2e-4390-9baa-a99f75457752")
+		)
+		(pin "25"
+			(uuid "e86a29d8-95a1-4d1a-b5c3-fc45f0a1f1e2")
+		)
+		(pin "24"
+			(uuid "0c2d6f1d-7d77-48f8-82a1-4d518bdbcd61")
+		)
+		(pin "77"
+			(uuid "b184ce95-fe4e-453c-a5b7-10f9f8cf9f93")
+		)
+		(pin "78"
+			(uuid "9d11570d-b964-4b91-a272-cce1ef987e8f")
+		)
+		(pin "34"
+			(uuid "5c2423fa-e008-4cee-bb89-c03c0cd88642")
+		)
+		(pin "50"
+			(uuid "ea165d0e-1398-4386-a5bc-5784eb107690")
+		)
+		(pin "49"
+			(uuid "522b385b-2a12-44cd-a0da-3749875d2a63")
+		)
+		(pin "79"
+			(uuid "436e7417-3395-40a7-95ef-74ab19c8b7b4")
+		)
+		(pin "80"
+			(uuid "a3cb2191-94ae-4336-b925-740c61eb4dc2")
+		)
+		(pin "81"
+			(uuid "0fe258d4-ef2b-45c1-8b18-4f2c7a7e6a0d")
+		)
+		(pin "48"
+			(uuid "2d031b0d-3392-4822-88d1-c099e8c28010")
+		)
+		(pin "82"
+			(uuid "7cbc3f18-4a23-4515-94f6-37eff3d2bec4")
+		)
+		(pin "47"
+			(uuid "79036a48-70dc-4272-b6ef-13fda6fe6c3a")
+		)
+		(pin "83"
+			(uuid "38276a76-5969-482b-bd32-d78324e011f2")
+		)
+		(pin "84"
+			(uuid "915ee243-065c-4050-b687-855a9a6d140b")
+		)
+		(pin "85"
+			(uuid "5192820e-1b2b-4747-b362-ac933e09fdf8")
+		)
+		(pin "46"
+			(uuid "348ea01a-844b-4280-8be3-29f45c30a3ba")
+		)
+		(pin "45"
+			(uuid "8ea0af0b-16e7-4681-aada-ba3bbe9379a2")
+		)
+		(pin "44"
+			(uuid "df02cf6d-e6f0-4b84-8076-aedeac71c894")
+		)
+		(pin "43"
+			(uuid "c1ee331c-6a08-434f-b7aa-a48e2c0da210")
+		)
+		(pin "86"
+			(uuid "5e8410ea-c5b2-4adc-859b-a931f155f045")
+		)
+		(pin "87"
+			(uuid "a05b053f-11c0-4111-b2d6-3dd3e6ddcddb")
+		)
+		(pin "42"
+			(uuid "d4c28499-61d2-4e91-b739-4500bc15cfb2")
+		)
+		(pin "41"
+			(uuid "c692b775-8d53-43c6-8fb0-d4baa90c8d02")
+		)
+		(pin "40"
+			(uuid "c3233913-8837-4992-81c0-d7f992f4cf16")
+		)
+		(pin "39"
+			(uuid "b4c1a180-17c1-4acd-a9df-c7b49cc8f47e")
+		)
+		(pin "38"
+			(uuid "b20e4b49-dcc1-4ecc-89ad-6e926d140fef")
+		)
+		(pin "37"
+			(uuid "2eb09508-dbbd-4b69-aa3a-0c0704408035")
+		)
+		(pin "36"
+			(uuid "adea0995-67ea-4efd-ad04-9cffb84a6608")
+		)
+		(pin "35"
+			(uuid "edc7c93f-74eb-4b6b-8d59-136ae5b873a8")
+		)
+		(pin "51"
+			(uuid "dd080626-b6df-4652-8165-1e3ee64007ee")
+		)
+		(pin "67"
+			(uuid "82712204-bebf-4087-9aae-0dc2d23baf22")
+		)
+		(pin "66"
+			(uuid "8503dfb8-d803-4e4b-8bf3-15682e7975be")
+		)
+		(pin "65"
+			(uuid "2b764db2-e4f0-4117-b702-ddebb14e4473")
+		)
+		(pin "88"
+			(uuid "b9ca3bc2-b250-4f77-96c1-f78e637b0df9")
+		)
+		(pin "89"
+			(uuid "72889be7-7a31-4113-b864-a61d259ef033")
+		)
+		(pin "90"
+			(uuid "dfee1d08-ab12-4c90-bc1c-1dc1f41f7873")
+		)
+		(pin "63"
+			(uuid "ce9238dc-e752-46c1-8673-0521dfe73396")
+		)
+		(pin "64"
+			(uuid "5982c8b4-9901-4051-a32c-eeb2053c40f0")
+		)
+		(pin "62"
+			(uuid "996e24b6-a31a-44b3-bd3d-29fe22602db3")
+		)
+		(pin "61"
+			(uuid "a53915e9-0174-46a4-8375-c44b8878dcdd")
+		)
+		(pin "60"
+			(uuid "ab67e4b5-6030-4760-9f1c-3fe3b3204a1f")
+		)
+		(pin "33"
+			(uuid "782b3474-27d8-4b85-b064-5bdcf7477b5c")
+		)
+		(pin "59"
+			(uuid "1fbc9d3b-1553-4f6e-b0c8-13d9d2a8ffad")
+		)
+		(pin "69"
+			(uuid "0822f0b5-39a0-45f2-8525-9c85936f7462")
+		)
+		(pin "4"
+			(uuid "04655945-d626-43bc-b864-20559dd11e2b")
+		)
+		(pin "57"
+			(uuid "4f62d536-5d59-4a7a-86c9-f1ed38b0dbd5")
+		)
+		(pin "5"
+			(uuid "62c552b1-828c-4a91-b507-3c0085282aff")
+		)
+		(pin "6"
+			(uuid "f4d4ffb8-a1f8-4bd0-a683-cff1235131e4")
+		)
+		(pin "7"
+			(uuid "90b75fe0-89e1-4089-9a60-f24a4b5b0092")
+		)
+		(pin "8"
+			(uuid "6622c099-8f0e-4f70-a203-37caf1f34580")
+		)
+		(pin "9"
+			(uuid "608472b4-08ae-4040-ad3f-8b70a78d1881")
+		)
+		(pin "10"
+			(uuid "4a603006-4e4e-426d-aa4e-1e293a4323a7")
+		)
+		(pin "11"
+			(uuid "a3785a06-5007-407e-9353-0421d2d4b215")
+		)
+		(pin "12"
+			(uuid "05199dff-f61f-43c5-aa66-33825f65a6c6")
+		)
+		(pin "13"
+			(uuid "82f7f290-4fac-42a6-ae35-de3a6c9ce3cb")
+		)
+		(pin "14"
+			(uuid "61291d81-0ffa-4ea9-9ba1-23cdb9d883d5")
+		)
+		(pin "15"
+			(uuid "237d4b51-e90b-4fb4-b08f-f1eacd4a9225")
+		)
+		(pin "16"
+			(uuid "6a7f4583-252e-4ae8-b9c1-f2f887214eda")
+		)
+		(pin "52"
+			(uuid "329e9268-277f-463c-857a-87356fb33f07")
+		)
+		(pin "71"
+			(uuid "01c4f78b-ed32-45de-a403-a111659da69b")
+		)
+		(pin "54"
+			(uuid "0526b613-a942-433d-accc-a69e0ccb3957")
+		)
+		(pin "3"
+			(uuid "9f8be9cd-392a-4f6a-9981-72abec9e312f")
+		)
+		(pin "2"
+			(uuid "afaedd59-45dc-4a29-84c1-d3de2e37fb1c")
+		)
+		(pin "1"
+			(uuid "2c61bfbd-7c69-44e5-8cc1-9d438365f4ac")
+		)
+		(pin "17"
+			(uuid "acd0d8eb-e474-4d2d-8793-5eb8cca2d528")
+		)
+		(pin "55"
+			(uuid "9038ec2a-2725-430b-9439-d543cd4705b5")
+		)
+		(pin "58"
+			(uuid "fb04cf51-9a2b-421b-9886-36b78f99080e")
+		)
+		(pin "53"
+			(uuid "75d15519-c446-441d-94ba-3bc3884d9d48")
+		)
+		(pin "56"
+			(uuid "24a47d2c-91c5-4972-9387-f868c4a071e5")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dart:DF40HC")
+		(at 44.45 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ddfa678b-0c77-4263-9589-0c0de7720b45")
+		(property "Reference" "J1"
+			(at 44.45 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DF40HC"
+			(at 44.45 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Hirose_DF40:Hirose_DF40HC(3.0)-90DS-0.4V_2x45_P0.4mm"
+			(at 44.45 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2889860.pdf"
+			(at 44.45 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HRS(广濑)"
+			(at 44.45 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DF40HC(3.0)-90DS-0.4V(51)"
+			(at 44.45 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2889860"
+			(at 44.45 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "68"
+			(uuid "bc394871-1677-4004-83bd-7746c52c6715")
+		)
+		(pin "70"
+			(uuid "d597ec0c-21dd-4234-89db-4d166f80a572")
+		)
+		(pin "27"
+			(uuid "dc947c38-dbd4-4b13-9f1e-073dd7276004")
+		)
+		(pin "20"
+			(uuid "279dee55-54b1-41e5-9699-759a912b23ab")
+		)
+		(pin "19"
+			(uuid "7842c087-ae10-4cd1-9112-260461955d1e")
+		)
+		(pin "76"
+			(uuid "620dbe6d-4c34-4a28-ac4b-619af14162e3")
+		)
+		(pin "31"
+			(uuid "177fca7f-aa8b-4843-96b9-e55feccb798e")
+		)
+		(pin "18"
+			(uuid "443e009a-47a6-44b6-8fd6-063c82c46121")
+		)
+		(pin "29"
+			(uuid "6afcd0e4-53a7-4b91-bae3-1f072ac27235")
+		)
+		(pin "21"
+			(uuid "52d77cb3-df58-4bbb-bcf9-a43f95883399")
+		)
+		(pin "22"
+			(uuid "ea6b3914-d0c2-4518-8b56-0c158a574604")
+		)
+		(pin "28"
+			(uuid "d4b6f736-2ff2-4186-89d4-634785ccdeb1")
+		)
+		(pin "23"
+			(uuid "a9217bf1-78b5-4dd3-8104-962b32f10764")
+		)
+		(pin "30"
+			(uuid "14826bd8-e32c-497a-9747-e2d0c28d4515")
+		)
+		(pin "26"
+			(uuid "66dadd74-2f44-48cb-983f-51697caf722a")
+		)
+		(pin "72"
+			(uuid "4e19a76c-961e-4ba2-9bd6-c50d42352899")
+		)
+		(pin "73"
+			(uuid "71387de9-fd57-49b2-acb4-05d6a26a2e05")
+		)
+		(pin "32"
+			(uuid "a5470927-cef3-4a5f-ac34-2a046103ec0f")
+		)
+		(pin "74"
+			(uuid "fd20467c-b12c-4654-a941-4275da88713c")
+		)
+		(pin "75"
+			(uuid "e254dfc1-a07a-4c7a-add9-6a67941f7a22")
+		)
+		(pin "25"
+			(uuid "87ad862d-87b2-462f-b2dc-0272399bb880")
+		)
+		(pin "24"
+			(uuid "9f6acee7-ffd9-4dbb-9abf-4b76f65aded9")
+		)
+		(pin "77"
+			(uuid "1177d35b-7b14-41a7-aae6-758702140349")
+		)
+		(pin "78"
+			(uuid "2c11848a-4cab-4152-a9c9-e5eb5b3cfa03")
+		)
+		(pin "34"
+			(uuid "602213d2-4f51-49b6-bdad-bdf1fdf4e1ab")
+		)
+		(pin "50"
+			(uuid "4a55acf6-9dbb-4c53-98fe-6b3f1f093f1b")
+		)
+		(pin "49"
+			(uuid "3fe863a9-844e-4bb7-b454-a3858bf227ae")
+		)
+		(pin "79"
+			(uuid "44709d7a-c758-478c-af11-517644517e70")
+		)
+		(pin "80"
+			(uuid "887858b6-02af-47cf-8c5b-e5d1c13a36fc")
+		)
+		(pin "81"
+			(uuid "09ad32e5-391e-4f15-8dae-7ad8cd3b30e8")
+		)
+		(pin "48"
+			(uuid "b6e13038-f0a1-45ef-8157-798bce84bdd7")
+		)
+		(pin "82"
+			(uuid "d834fad2-6d34-4a74-b61e-c322ec6e0680")
+		)
+		(pin "47"
+			(uuid "4c232694-6ea3-4887-9a0b-1da9423de140")
+		)
+		(pin "83"
+			(uuid "cbb8583b-cc20-466e-acac-58594904af91")
+		)
+		(pin "84"
+			(uuid "4628f319-b53a-4faf-826e-82d13e299cd9")
+		)
+		(pin "85"
+			(uuid "9c0d81cd-d5e6-4444-b07a-af1b68bc3d39")
+		)
+		(pin "46"
+			(uuid "e065915e-9afe-4d5d-9c0e-99b6153b37e9")
+		)
+		(pin "45"
+			(uuid "8de68df5-073d-412d-81cd-ee43fe2c8044")
+		)
+		(pin "44"
+			(uuid "36453de6-ab2a-497c-b04e-35da73069d0d")
+		)
+		(pin "43"
+			(uuid "750afa8a-2f30-4c78-9fe8-769ef5d18acd")
+		)
+		(pin "86"
+			(uuid "2364cb25-8f2a-467f-9a6b-aed2803cef42")
+		)
+		(pin "87"
+			(uuid "9ef740d5-ffbc-43a3-9cdf-9713a0b4a25e")
+		)
+		(pin "42"
+			(uuid "fc2e6ec6-c47d-4e5c-90a0-d32a5809414b")
+		)
+		(pin "41"
+			(uuid "17794e51-f6e8-4795-abf2-74065d25b49f")
+		)
+		(pin "40"
+			(uuid "c0e06abd-7fb0-402d-ae49-b2f821136d6a")
+		)
+		(pin "39"
+			(uuid "ef147f52-dd8a-4ee1-9d81-a738e7b3d3b8")
+		)
+		(pin "38"
+			(uuid "260c03d1-aaaf-4e17-aea5-4f5bb923bbf0")
+		)
+		(pin "37"
+			(uuid "9e03bcb5-7a09-4fa2-86cd-047cd9e97185")
+		)
+		(pin "36"
+			(uuid "03e033f8-aad0-43eb-b405-916e3c29bc25")
+		)
+		(pin "35"
+			(uuid "27099482-7b03-4cdc-bfed-1261dd3479fa")
+		)
+		(pin "51"
+			(uuid "207d1ca7-716f-4c00-b738-33ffaf5658a8")
+		)
+		(pin "67"
+			(uuid "51b494b0-7029-47c9-8c33-c0c28e3401a7")
+		)
+		(pin "66"
+			(uuid "570768c7-928b-4daa-8337-3556def95a9c")
+		)
+		(pin "65"
+			(uuid "13496f18-251e-44cf-8ad2-3e4bb447328f")
+		)
+		(pin "88"
+			(uuid "74077cb9-da03-4e5b-b01c-0b55a51c07a1")
+		)
+		(pin "89"
+			(uuid "cc17c5f5-f682-42d4-9525-59f6c67954b8")
+		)
+		(pin "90"
+			(uuid "fd1bf1f8-9f06-4252-8f74-e0b710555732")
+		)
+		(pin "63"
+			(uuid "00445fb4-efcc-4eec-bf47-15b32f8d3734")
+		)
+		(pin "64"
+			(uuid "ccda9eee-a6d2-4e44-acd4-899ec83d8e60")
+		)
+		(pin "62"
+			(uuid "f9ade674-5c57-4e53-bc02-854dd181ecf2")
+		)
+		(pin "61"
+			(uuid "00426854-4d42-43c9-896b-737e21acc22f")
+		)
+		(pin "60"
+			(uuid "87b9e0a6-de64-4616-8ded-6c0cf6ab2798")
+		)
+		(pin "33"
+			(uuid "7652f73d-bbc6-4bbb-acc2-413cf4d12469")
+		)
+		(pin "59"
+			(uuid "d7126c95-7803-4c9f-9ffc-5d28e6196951")
+		)
+		(pin "69"
+			(uuid "6a7b6315-b4af-4234-8756-d462c84d03c5")
+		)
+		(pin "4"
+			(uuid "d994f168-c888-4102-96c3-2a598bc82477")
+		)
+		(pin "57"
+			(uuid "47937f7f-0009-4df2-aa15-5863cd2a4b19")
+		)
+		(pin "5"
+			(uuid "ea837a86-8faa-44e9-a167-33455ea11454")
+		)
+		(pin "6"
+			(uuid "f0320f84-0724-48b8-9638-4697e940395b")
+		)
+		(pin "7"
+			(uuid "310ce068-8804-4594-8773-b22be3e1329f")
+		)
+		(pin "8"
+			(uuid "f2ff9030-f5a9-46fb-9c00-1ab6bb1c5ec4")
+		)
+		(pin "9"
+			(uuid "f03af115-0e0f-41d7-8eb6-730994c9d083")
+		)
+		(pin "10"
+			(uuid "041cb89b-3ffb-4dfc-a428-fdcb814d5c7a")
+		)
+		(pin "11"
+			(uuid "362b5179-85ed-4732-bfcc-d0028dbe97ec")
+		)
+		(pin "12"
+			(uuid "c9adee75-8b79-4f76-8d9f-324194eb40df")
+		)
+		(pin "13"
+			(uuid "f0778b2a-195b-41ce-8412-bd813d8b3538")
+		)
+		(pin "14"
+			(uuid "705ca854-a3af-4ef6-8f30-d3dfeb989de6")
+		)
+		(pin "15"
+			(uuid "f24d6347-43f5-41de-9001-59582fa61c99")
+		)
+		(pin "16"
+			(uuid "98706c85-d6b1-450d-9563-821d9d0da8df")
+		)
+		(pin "52"
+			(uuid "c407047f-951e-4f5d-b234-1548209d2715")
+		)
+		(pin "71"
+			(uuid "096695d0-c0b3-4d24-b0ab-6bdd2849e019")
+		)
+		(pin "54"
+			(uuid "517e9183-b75f-4fa9-81d4-a5389856e124")
+		)
+		(pin "3"
+			(uuid "55044760-98ee-40f6-8d51-6dc9c0a7ca94")
+		)
+		(pin "2"
+			(uuid "b520607d-11ee-435a-a192-16e8828343f0")
+		)
+		(pin "1"
+			(uuid "82e30d16-3a14-489d-9526-aa04290ad81d")
+		)
+		(pin "17"
+			(uuid "b6c054ae-7915-4943-b0b9-0169fd510a4c")
+		)
+		(pin "55"
+			(uuid "d60a6f1e-f745-47f0-9fa6-2905e1304732")
+		)
+		(pin "58"
+			(uuid "09bd1cda-a7cb-44ae-9454-30aee8122fd6")
+		)
+		(pin "53"
+			(uuid "9b231dc1-790d-428a-83ae-2412d79c32de")
+		)
+		(pin "56"
+			(uuid "a1a11389-932e-44d6-9f4b-f2b5cb61db77")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dart:DF40HC")
+		(at 154.94 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e097fa83-b640-4f1a-985e-86e664b6834c")
+		(property "Reference" "J2"
+			(at 154.94 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DF40HC"
+			(at 154.94 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Hirose_DF40:Hirose_DF40HC(3.0)-90DS-0.4V_2x45_P0.4mm"
+			(at 154.94 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2889860.pdf"
+			(at 154.94 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HRS(广濑)"
+			(at 154.94 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DF40HC(3.0)-90DS-0.4V(51)"
+			(at 154.94 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2889860"
+			(at 154.94 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "68"
+			(uuid "90541eb9-ff85-4cc8-9f68-c3b0082eb822")
+		)
+		(pin "70"
+			(uuid "b3db14b0-1073-41d7-b2ab-31aec1426831")
+		)
+		(pin "27"
+			(uuid "ea784102-e21f-450a-98a9-02d5985e24ce")
+		)
+		(pin "20"
+			(uuid "5c56bab6-5e28-42a2-820e-a1bf1f5e6a0f")
+		)
+		(pin "19"
+			(uuid "f2bd6c48-80a3-4904-a200-4082bc3f860a")
+		)
+		(pin "76"
+			(uuid "1a690f6a-1e1e-4d0f-9d43-3f24284154e8")
+		)
+		(pin "31"
+			(uuid "94e4c8b8-c570-42a2-a1f6-f56595e2f3eb")
+		)
+		(pin "18"
+			(uuid "94212fd8-fe52-47fc-8efc-fcab506c1d4c")
+		)
+		(pin "29"
+			(uuid "6b99fd8a-35f4-4384-b146-0fc3df09769f")
+		)
+		(pin "21"
+			(uuid "e619c181-bf16-4207-b05f-9a08871d3820")
+		)
+		(pin "22"
+			(uuid "44507f3b-4c7b-4d60-bd4c-75d27a0f350b")
+		)
+		(pin "28"
+			(uuid "f0f6eb75-b01a-4d67-ad61-72d87e71ad3d")
+		)
+		(pin "23"
+			(uuid "404fe7e2-4dc7-48f5-b245-cc393cbdb1a4")
+		)
+		(pin "30"
+			(uuid "6f3fca65-e03c-4952-8521-42123d0457ce")
+		)
+		(pin "26"
+			(uuid "100f3033-0be1-42c0-b232-372d80cdb2c7")
+		)
+		(pin "72"
+			(uuid "cd74890e-5f4c-4c1d-b626-a0f1d7da573a")
+		)
+		(pin "73"
+			(uuid "5242a951-3df8-4a4a-8bb5-dcd7db8f78f8")
+		)
+		(pin "32"
+			(uuid "02dcf03f-19ef-4b44-92b9-2f9834d850ad")
+		)
+		(pin "74"
+			(uuid "d5987f55-5ce7-4b82-996b-0ae7d0f075a8")
+		)
+		(pin "75"
+			(uuid "f890b4e4-9b5f-4fc2-940b-33451332ee4c")
+		)
+		(pin "25"
+			(uuid "d057f471-478b-4b98-aafb-e463f01b2368")
+		)
+		(pin "24"
+			(uuid "fb33eed5-ad9b-4eda-9058-696fb7a30886")
+		)
+		(pin "77"
+			(uuid "f923afba-e04a-4748-9e05-1eb676b44115")
+		)
+		(pin "78"
+			(uuid "fff8e0cb-e557-4550-aa99-a7a0f0b4bbb6")
+		)
+		(pin "34"
+			(uuid "5ac4055a-9867-4430-b9aa-d3ab5ca987f7")
+		)
+		(pin "50"
+			(uuid "7ba35cdd-bfc7-4064-b637-39bfd66a091b")
+		)
+		(pin "49"
+			(uuid "d69340cd-78ed-4281-b4fc-ec386dcdf5ca")
+		)
+		(pin "79"
+			(uuid "7308ef3f-8913-4895-bdab-f583b3666712")
+		)
+		(pin "80"
+			(uuid "685e6893-3b4c-476d-92b2-6ffd5eab6fb2")
+		)
+		(pin "81"
+			(uuid "d4df03e2-7d53-45db-803d-24abd8a6e3aa")
+		)
+		(pin "48"
+			(uuid "48867799-6631-4cf8-8ced-c2717af5ccd6")
+		)
+		(pin "82"
+			(uuid "1008505f-e13a-47c3-9941-736645f6c55c")
+		)
+		(pin "47"
+			(uuid "c78fb310-760f-4695-98ce-d1ff4810bb99")
+		)
+		(pin "83"
+			(uuid "77a31030-e7b0-4fc8-9db1-23c2c2e92477")
+		)
+		(pin "84"
+			(uuid "c1d74382-2574-48d4-a971-4a729bcc7c0a")
+		)
+		(pin "85"
+			(uuid "2f5a767d-3d26-4e8b-baee-725cee0f6b2f")
+		)
+		(pin "46"
+			(uuid "9ba14489-0503-49b7-b0d7-26366e9e56c8")
+		)
+		(pin "45"
+			(uuid "af422129-a2bb-4084-bd60-99adfcd27a6f")
+		)
+		(pin "44"
+			(uuid "012fd244-0857-4184-aed2-5d90efa4354e")
+		)
+		(pin "43"
+			(uuid "411bdfb7-08db-47be-a0d6-53f50a220b3a")
+		)
+		(pin "86"
+			(uuid "e08e4cd5-2d1b-493e-b99d-74f44092cd25")
+		)
+		(pin "87"
+			(uuid "036c5180-b895-4ac4-8dd4-eb51dd9120c3")
+		)
+		(pin "42"
+			(uuid "66f4859a-25cc-452d-80aa-36c70341b49b")
+		)
+		(pin "41"
+			(uuid "8c0f4089-551d-4b9f-bd20-ea8afcfd593a")
+		)
+		(pin "40"
+			(uuid "0eeab0ab-b787-4de4-96df-5354ec063354")
+		)
+		(pin "39"
+			(uuid "d090ffb5-7f32-4c9b-8f01-31cc6e958698")
+		)
+		(pin "38"
+			(uuid "ddda6f5f-9883-4058-b559-b9085d253270")
+		)
+		(pin "37"
+			(uuid "afa66991-8ba6-41e7-9ecd-e2f387c410c1")
+		)
+		(pin "36"
+			(uuid "1df7d7e0-817c-484b-8c7f-f712f31bec33")
+		)
+		(pin "35"
+			(uuid "f26d32cd-889d-4062-96da-3b58a11904de")
+		)
+		(pin "51"
+			(uuid "220e633d-aa64-4d6a-8020-cd90c2728b5d")
+		)
+		(pin "67"
+			(uuid "68a851f8-58cc-4341-a5bd-12613295dea9")
+		)
+		(pin "66"
+			(uuid "2bb545b8-12c5-45e6-909f-a492dded91f8")
+		)
+		(pin "65"
+			(uuid "44e272a5-f90c-4c39-a1f3-991b7cd27334")
+		)
+		(pin "88"
+			(uuid "8fd1efad-7e87-468d-b1be-e69125557f27")
+		)
+		(pin "89"
+			(uuid "39fff82d-b4fd-43f7-9f27-43e0adfe01f4")
+		)
+		(pin "90"
+			(uuid "61f3c930-39f4-4973-9858-bbe77839b55e")
+		)
+		(pin "63"
+			(uuid "64b3bc72-74e9-459a-882d-a262554af56a")
+		)
+		(pin "64"
+			(uuid "7cc14935-3bfa-43eb-b17c-2abeb584f85d")
+		)
+		(pin "62"
+			(uuid "67be6937-eae3-4644-9653-959f8eee3341")
+		)
+		(pin "61"
+			(uuid "12da3a08-13d9-4ee5-8cea-43318eff40b9")
+		)
+		(pin "60"
+			(uuid "d874d594-4c89-4f98-a170-27397749d12d")
+		)
+		(pin "33"
+			(uuid "9e54c04f-bbc7-49ec-9bb8-3195afeef818")
+		)
+		(pin "59"
+			(uuid "dd75dc37-3390-441d-92c8-33d3a3078945")
+		)
+		(pin "69"
+			(uuid "89b40f7a-d1af-4c52-86c6-58a60251f2ac")
+		)
+		(pin "4"
+			(uuid "1dc48478-7bf1-4dcf-9a5b-e01dde786417")
+		)
+		(pin "57"
+			(uuid "306ab275-ab69-467b-892c-2ebcc5156fe4")
+		)
+		(pin "5"
+			(uuid "544a45d7-0b97-4444-afef-0694d2878446")
+		)
+		(pin "6"
+			(uuid "0a435405-9554-44b4-802b-f9200572cd86")
+		)
+		(pin "7"
+			(uuid "252698ba-5bc0-4004-b5bd-c101912698ee")
+		)
+		(pin "8"
+			(uuid "3c3146ff-d86c-4663-b1ab-759592c4d86d")
+		)
+		(pin "9"
+			(uuid "a1a6f6e8-0490-4d2e-af32-1423a6483b0c")
+		)
+		(pin "10"
+			(uuid "2b820d81-a839-49a2-bb5c-f580eb6b3a19")
+		)
+		(pin "11"
+			(uuid "f8c9db8c-db92-46f5-a3d8-38342d2c8fa6")
+		)
+		(pin "12"
+			(uuid "6e46a0b3-ff63-41c3-be24-23ba39f98a38")
+		)
+		(pin "13"
+			(uuid "c3f05a8c-c716-44cf-bd04-76682a6cbbd5")
+		)
+		(pin "14"
+			(uuid "42f32431-e996-434f-bc2c-a9676ab0fb16")
+		)
+		(pin "15"
+			(uuid "4d356799-9d08-41eb-95e5-5e2e2c0960ca")
+		)
+		(pin "16"
+			(uuid "48f118a3-c753-41c2-8003-5bc731e8becc")
+		)
+		(pin "52"
+			(uuid "8b0b0339-4675-4cb2-8080-1037d7a2e464")
+		)
+		(pin "71"
+			(uuid "f5df60c0-c10a-4279-a7d2-efe0cd3dd9eb")
+		)
+		(pin "54"
+			(uuid "a3a197eb-4171-4a08-b5a5-eb2d19405d2a")
+		)
+		(pin "3"
+			(uuid "788b2bd6-0f89-450e-86ef-92099fdb09aa")
+		)
+		(pin "2"
+			(uuid "014a34a7-a0cb-4efb-bbe7-34ddc359af40")
+		)
+		(pin "1"
+			(uuid "952c25bb-3797-4384-b854-857eac073882")
+		)
+		(pin "17"
+			(uuid "9a124c67-2fbf-49fe-a7b6-e6b5c9412b7d")
+		)
+		(pin "55"
+			(uuid "568276b8-6b6d-4599-8424-cd0d287596e0")
+		)
+		(pin "58"
+			(uuid "4f646e25-d7f4-4d51-b51f-ddf812eaba99")
+		)
+		(pin "53"
+			(uuid "ee8179b3-729a-48e2-bd49-175667cf66e2")
+		)
+		(pin "56"
+			(uuid "682582b0-d7c9-4f88-9e41-040500f74e52")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 105.41 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e6014d65-fbeb-47c4-b2c5-57a2ad301052")
+		(property "Reference" "#PWR015"
+			(at 140.97 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "190a103c-7bfa-47d4-87ae-b2edebd7507c")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ecc505eb-130c-41e1-aadb-3455482c14ad")
+		(property "Reference" "#PWR033"
+			(at 74.93 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "455fd0ea-2c26-44a3-ad25-c561e163f7bc")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6f1eee9-615e-4618-8cc7-70aa2824386b")
+		(property "Reference" "#PWR037"
+			(at 104.14 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e16ee0d2-dd66-4fe1-91b4-a0b5ec9be9e0")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f876468c-5bab-489e-a50d-744555f1cd4a")
+		(property "Reference" "#PWR040"
+			(at 49.53 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 49.53 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e0441f6-c203-456b-9483-508de49406bc")
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57/b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C3_SDA"
+		(shape passive)
+		(at 54.61 30.48 90)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "62dcf4e6-2b21-464b-b1ee-cb0acaaf87cf")
+	)
+	(global_label "I2C3_SCL"
+		(shape passive)
+		(at 46.99 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "5d373599-fd73-4304-bd9b-6cad47d25f06")
+	)
+	(global_label "GPIO1_IO10"
+		(shape passive)
+		(at 62.23 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "47f00c4d-04c2-4b0d-9322-75c134a9bd38")
+	)
+	(global_label "GPIO1_IO01"
+		(shape passive)
+		(at 92.71 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "842f5d54-e660-45e2-a11b-74e0dbbd7819")
+	)
+	(global_label "GPIO1_IO11"
+		(shape passive)
+		(at 85.09 30.48 90)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "8b81f314-c909-4d83-963d-d1c904aa9725")
+	)
+	(global_label "GPIO1_IO12"
+		(shape passive)
+		(at 57.15 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "4811fd13-d849-436a-ad72-8ab13642df1d")
+	)
+	(global_label "GPIO1_IO03"
+		(shape passive)
+		(at 67.31 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "83e99532-5c6c-4631-a56d-2fb43786f2dc")
+	)
+	(global_label "GPIO1_IO05"
+		(shape passive)
+		(at 87.63 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "c8410fb8-bdde-4bd0-8272-71a20d92691b")
+	)
+	(global_label "GPIO1_IO06"
+		(shape passive)
+		(at 77.47 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "2c9642b4-4fa7-4b87-a85d-c82430e2bfb4")
+	)
+	(global_label "GPIO1_IO08"
+		(shape passive)
+		(at 82.55 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "013b0496-aaae-4ccf-a2d1-671db902501f")
+	)
+	(global_label "GPIO5_IO04"
+		(shape passive)
+		(at 90.17 30.48 90)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "c0ed8720-4580-479d-8df4-b15f8ab20ee1")
+	)
+	(global_label "GPIO5_IO03"
+		(shape passive)
+		(at 69.85 30.48 90)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "27094860-0b44-46c1-97b4-ca58daf30a9a")
+	)
+	(global_label "GPIO1_IO13"
+		(shape passive)
+		(at 59.69 30.48 90)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "1139d73e-a5ef-475f-9704-3fe9f265cac6")
+	)
+	(global_label "GPIO1_IO14"
+		(shape passive)
+		(at 52.07 45.72 270)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "890bda4b-da6f-42d9-af03-916c50209f94")
+	)
+	(global_label "GPIO1_IO15"
+		(shape passive)
+		(at 64.77 30.48 90)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "ded8ae79-a8b6-4fd1-a1c0-40ad99d8308f")
+	)
+	(global_label "GPIO1_IO00"
+		(shape passive)
+		(at 36.83 69.85 180)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "77331531-14fd-4f5c-b85b-64f1b9cf98bc")
+	)
+	(global_label "SPI1_MOSI"
+		(shape passive)
+		(at 162.56 95.25 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "988fbb90-7c11-413f-bdb2-0fd2fcaccc85")
+	)
+	(global_label "SPI1_MISO"
+		(shape passive)
+		(at 162.56 100.33 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "72affc43-e6f8-4e39-9f60-a720b954c491")
+	)
+	(global_label "SPI1_SCLK"
+		(shape passive)
+		(at 162.56 110.49 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "b5695c89-0df6-4551-8fe4-9b9adfff9224")
+	)
+	(global_label "SPI1_CS0"
+		(shape passive)
+		(at 162.56 105.41 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "df1bed69-ed27-4e1b-a338-1f2fb6365a06")
+	)
+	(global_label "I2C2_SDA"
+		(shape passive)
+		(at 147.32 151.13 180)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "4b3ca729-6f03-4e16-9e2a-f001ec610c79")
+	)
+	(global_label "I2C2_SCL"
+		(shape passive)
+		(at 147.32 156.21 180)
+		(effects (font (size 1.524 1.524)) (justify right))
+		(uuid "cdeb508b-8ac7-4d7d-8f80-f2e19c24d837")
+	)
+	(global_label "UART3_TX"
+		(shape passive)
+		(at 162.56 80.01 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "3e454c15-34ac-4677-a293-fdafff1f9b64")
+	)
+	(global_label "UART3_RX"
+		(shape passive)
+		(at 162.56 85.09 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "5b67d58a-9ee6-4765-aa30-34d9d63a876d")
+	)
+	(global_label "UART2_RX"
+		(shape passive)
+		(at 162.56 90.17 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "71312c14-5521-4511-b16c-2e9fd918caaf")
+	)
+	(global_label "UART2_TX"
+		(shape passive)
+		(at 162.56 87.63 0)
+		(effects (font (size 1.524 1.524)) (justify left))
+		(uuid "d31e2142-6ddb-4c04-9467-45c215de49e9")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

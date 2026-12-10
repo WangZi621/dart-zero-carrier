@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "dart")(type "KiCad")(uri "${KIPRJMOD}/lib/dart.pretty")(options "")(descr "Project-specific footprints for DART-MX8M-MINI carrier"))
+)

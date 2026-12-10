@@ -1,0 +1,251 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "862e2a3d-2c54-49e6-971d-5a56d6228e57")
+	(paper "A4")
+	(title_block
+		(title "DART-MX8M-MINI v1.1 Carrier Board")
+		(date "2026-11-27")
+		(rev "0.1")
+		(comment 1 "Target SoM: Variscite DART-MX8M-MINI v1.1")
+		(comment 2 "Stackup: JLCPCB JLC04161H-7628 (4-layer, 1.6mm)")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30.48 81.28)
+		(size 50.8 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "18befdc8-a344-4949-8965-a5c5ce4ce799")
+		(property "Sheetname" "USB"
+			(at 30.48 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB.kicad_sch"
+			(at 30.48 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 81.28)
+		(size 50.8 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "43e7495b-54b7-48b3-a0d3-2fe054c2c994")
+		(property "Sheetname" "GPIO"
+			(at 101.6 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GPIO.kicad_sch"
+			(at 101.6 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 30.48)
+		(size 50.8 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6dfa0c00-adb5-45e9-8aaf-176497f67c88")
+		(property "Sheetname" "Power"
+			(at 30.48 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 30.48 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 30.48)
+		(size 50.8 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b69cdd4a-36bd-4a8e-bb39-f93f4b71baaa")
+		(property "Sheetname" "SoM"
+			(at 101.6 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SoM.kicad_sch"
+			(at 101.6 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 172.72 30.48)
+		(size 50.8 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "efa14a68-4048-46fd-9c9f-87fce684bd36")
+		(property "Sheetname" "Boot_Debug"
+			(at 172.72 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Boot_Debug.kicad_sch"
+			(at 172.72 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dart-carrier"
+				(path "/862e2a3d-2c54-49e6-971d-5a56d6228e57"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
